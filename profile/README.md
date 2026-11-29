@@ -6,6 +6,8 @@ DawBets finds positive expected value bets. It compares prices across sportsbook
 
 **iPhone:** [App Store](https://apps.apple.com/us/app/id6782446755)
 
+**Android:** [Play Store](https://play.google.com/store/apps/details?id=com.dawbets.app)
+
 **Contact:** team@dawbets.com
 
 Our code is private. To reach us, email team@dawbets.com.
